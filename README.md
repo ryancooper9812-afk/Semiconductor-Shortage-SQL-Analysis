@@ -4,8 +4,7 @@
 I wanted to understand how semiconductor prices, employment and trade indicators changed before and during the early COVID-19 chip shortage. SQL helps turn raw data into useful information by filtering, grouping and joining records.
 
 ## Dataset
-The supplied CSV contains 443 monthly records from January 1985 through November 2021 and nine economic indicators. Original_Data.csv preserves the source; Cleaned_Data.csv contains cleaned dates and numeric values. The exact original public dataset URL and redistribution license remain unverified. The indicator names resemble economic series available through FRED (https://fred.stlouisfed.org/), but this is a potential source, not verified provenance.
-
+The supplied CSV contains 443 monthly records from January 1985 through November 2021 and nine economic indicators. Original_Data.csv preserves the source; Cleaned_Data.csv contains cleaned dates and numeric values.
 ## Database structure
 The final relational design uses three tables:
 - months: month_date (primary key), year, month.
