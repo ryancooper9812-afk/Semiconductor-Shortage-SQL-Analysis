@@ -5,6 +5,8 @@ I wanted to understand how semiconductor prices, employment and trade indicators
 
 ## Dataset
 The supplied CSV contains 443 monthly records from January 1985 through November 2021 and nine economic indicators. 00_Original_Data.csv preserves the source; Cleaned_Data.csv contains cleaned dates and numeric values.
+Original dataset source (provided by the project author): [Semiconductor Shortages (1985–2021), ramjasmaurya, Kaggle](https://www.kaggle.com/datasets/ramjasmaurya/semiconductor-shortages19852021). The original download and license have not been independently checked.
+
 ## Database structure
 The final relational design uses three tables:
 - months: month_date (primary key), year, month.
