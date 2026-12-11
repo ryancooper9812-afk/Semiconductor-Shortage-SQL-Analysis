@@ -52,5 +52,4 @@ These results answer my original question by showing how different industry indi
 ## Validation
 Earlier local SQLite tests are documented in SQL_Test_Results.md. The final build includes Database_Validation.sql for reproducible checks. Run the final scripts in DBeaver to confirm the results before submission.
 
-## Author
-Ryan Cooper
+
