@@ -4,7 +4,7 @@
 I wanted to understand how semiconductor prices, employment and trade indicators changed before and during the early COVID-19 chip shortage. SQL helps turn raw data into useful information by filtering, grouping and joining records.
 
 ## Dataset
-The supplied CSV contains 443 monthly records from January 1985 through November 2021 and nine economic indicators. Original_Data.csv preserves the source; Cleaned_Data.csv contains cleaned dates and numeric values.
+The supplied CSV contains 443 monthly records from January 1985 through November 2021 and nine economic indicators. 00_Original_Data.csv preserves the source; Cleaned_Data.csv contains cleaned dates and numeric values.
 ## Database structure
 The final relational design uses three tables:
 - months: month_date (primary key), year, month.
@@ -16,7 +16,7 @@ There are 443 dates, 9 indicators and 3,489 available measurements. The 498 unav
 
 ## How to run in DBeaver
 1. Create a new SQLite database connection and file.
-2. Import Original_Data.csv as semiconductor_raw with all columns TEXT, using the CSV header.
+2. Import 00_Original_Data.csv as semiconductor_raw with all columns TEXT, using the CSV header.
 3. Run Data_Cleaning.sql to create semiconductor.
 4. Run Data_Exploration.sql to inspect the staging data.
 5. Run Database_Creation.sql to create and populate the three related tables and view.
