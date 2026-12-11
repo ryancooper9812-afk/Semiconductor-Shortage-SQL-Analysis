@@ -15,7 +15,7 @@ CREATE TABLE observations (
 INSERT INTO observations SELECT date, 1, producer FROM semiconductor WHERE producer IS NOT NULL;
 INSERT INTO observations SELECT date, 2, export_price FROM semiconductor WHERE export_price IS NOT NULL;
 INSERT INTO observations SELECT date, 3, import_price FROM semiconductor WHERE import_price IS NOT NULL;
-INSERT INTO observations SELECT date, 4, employment FROM semiconductor WHERE employment IS NOT NULL;
+INSERT INTO observations SELECT date, 4, CAST(employment AS INTEGER) FROM semiconductor WHERE employment IS NOT NULL;
 INSERT INTO observations SELECT date, 5, other_export FROM semiconductor WHERE other_export IS NOT NULL;
 INSERT INTO observations SELECT date, 6, weight FROM semiconductor WHERE weight IS NOT NULL;
 INSERT INTO observations SELECT date, 7, capital_import FROM semiconductor WHERE capital_import IS NOT NULL;
