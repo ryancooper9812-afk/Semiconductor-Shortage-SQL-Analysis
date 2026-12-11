@@ -29,13 +29,13 @@ Data_Analysis.sql contains additional queries against the cleaned staging table.
 | Query | Purpose | Insight |
 |---|---|---|
 | 1 | Annual producer price averages | Producer prices declined between 2019 and 2021. |
-| 2 | Top ten monthly producer prices | Historical peaks can be compared with shortage-era values. |
+| 2 | Top ten monthly producer prices | The highest monthly index was 105.7 in April 1993. |
 | 3 | Annual employment | Employment fell in 2020 and partially recovered in 2021. |
-| 4 | Import/export price comparison | Compares prices using months where both series are available. |
+| 4 | Import/export price comparison | During 2019–2021 export averages rose while import averages fell and partially recovered. |
 | 5 | Compare 2018–2021 | Employment and price indicators moved differently during the early shortage. |
-| 6 | INNER JOIN across three tables | Annual indicator averages and measurement counts reveal differences in trends and coverage. |
+| 6 | INNER JOIN across three tables | Broader production fell from 98.77 in 2019 to 93.01 in 2020, then recovered to 97.92 in 2021. |
 | 7 | CTE for producer price percentage change | The 2019–2021 change was negative, approximately 1.4%. |
-| 8 | Above-average prices using a subquery | Identifies months exceeding the historical producer price average. |
+| 8 | Above-average prices using a subquery | 223 months exceeded the historical producer price average of approximately 80.79. |
 
 ## Key findings
 | Annual average | 2019 | 2020 | 2021 |
