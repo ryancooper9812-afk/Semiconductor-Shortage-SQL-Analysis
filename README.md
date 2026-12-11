@@ -10,7 +10,7 @@ Analyze semiconductor prices, employment and broader industrial production befor
 SQLite, DBeaver and GitHub.
 
 ## Workflow
-Import CSV as semiconductor_raw with all columns as TEXT. Run Data_Cleaning.sql, Data_Exploration.sql and Data_Analysis.sql in order.
+Import Original_Data.csv as semiconductor_raw with all columns as TEXT. Run Data_Cleaning.sql, Data_Exploration.sql and Data_Analysis.sql in order.
 
 ## Key findings
 | Annual average | 2019 | 2020 | 2021 |
@@ -25,3 +25,10 @@ Employment and broader production fell in 2020 and partially recovered in 2021. 
 
 ## Author
 Ryan Cooper
+
+## Dataset files and validation
+- Original_Data.csv: supplied data, with line endings normalized.
+- Cleaned_Data.csv: ISO dates, short column names and blank missing values.
+- SQLite validation: 443 records retained, no duplicate dates, dates 1985-01-01 through 2021-11-01. Cleaning transformation, four exploration queries and ten analytical queries executed successfully in SQLite. The local cleaned CSV matched the SQL cleaning output numerically.
+- Producer price index change from 2019 to 2021: -1.36%. Highest annual average import index: 1989 (162.4). Historical producer price range: 53.8–105.7.
+- Original publisher and redistribution license remain unverified; datasets included at project owner's request.
