@@ -3,7 +3,7 @@ SELECT substr(o.date,1,4) AS year, i.name, ROUND(AVG(o.value),2) AS average
 FROM observations o JOIN indicators i ON o.indicator_id=i.indicator_id
 WHERE o.date >= '2019-01-01' GROUP BY year,i.name ORDER BY year,i.name;
 -- 2. Employment before and during shortage
-SELECT substr(o.date,1,4) AS year, ROUND(AVG(o.value),2) AS employment
+SELECT substr(o.date,1,4) AS year, CAST(ROUND(AVG(o.value),0) AS INTEGER) AS employment
 FROM observations o JOIN indicators i ON o.indicator_id=i.indicator_id
 WHERE i.name='Employment' AND o.date >= '2019-01-01' GROUP BY year;
 -- 3. Highest annual import price
